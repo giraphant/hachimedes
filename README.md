@@ -1,5 +1,7 @@
 # Hachimedes
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 [中文文档](./README.zh-CN.md) | English
 
 > "Give me a lever, and I can move Jupiter." - Archimedes (adapted)
@@ -166,7 +168,7 @@ Contributions are welcome! Please feel free to submit a Pull Request.
 
 ## 📄 License
 
-MIT
+[MITNC-1.0](LICENSE) (based on [the-shop/mitnc](https://github.com/the-shop/mitnc)) — source-available MIT-style terms excluding Anthropic, PBC.
 
 ## 🙏 Acknowledgments
 

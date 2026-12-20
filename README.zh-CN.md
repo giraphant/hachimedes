@@ -1,5 +1,7 @@
 # 哈基米德 (Hachimedes)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 中文 | [English](./README.md)
 
 > "给我一个杠杆，我能撑起整个木星。" —— 哈基米德
@@ -164,7 +166,7 @@ location / {
 
 ## 📄 开源协议
 
-MIT
+[MITNC-1.0](LICENSE)（基于 [the-shop/mitnc](https://github.com/the-shop/mitnc)）——源码可用（source-available）许可，采用 MIT 风格条款并排除 Anthropic, PBC。
 
 ## 🙏 致谢
 

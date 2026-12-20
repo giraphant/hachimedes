@@ -19,7 +19,7 @@
     "defi"
   ],
   "author": "",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "dependencies": {
     "@jup-ag/api": "^6.0.45",
     "@jup-ag/lend": "^0.0.101",
